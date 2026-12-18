@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Eden Alon 👋
 
-<!--
-**EdenAlon23/EdenAlon23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & developer of [IvriRise](https://www.ivririse.com)** · Full-stack developer (C#/.NET, TypeScript, React) · 3rd-year B.Sc. Computer Science student at HIT, cybersecurity track.
 
-Here are some ideas to get you started:
+I turn messy real-world problems into secure, working systems, and I own them end to end: database, API, UI, deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio:** [eden-alon.com](https://eden-alon.com) · 💼 [LinkedIn](https://www.linkedin.com/in/eden-izhak-alon/)
+
+## Featured projects
+
+**🚀 [IvriRise](https://www.ivririse.com)**: my own startup. An adaptive Hebrew learning platform for every stage, from kindergarten to Bagrut, new immigrants and schools. A Hebrew engine checks every letter and explains each mistake.
+`.NET 10` `PostgreSQL` `Redis` `Next.js 15` `React 19` `TypeScript`
+
+**🏀 [Courtside](https://github.com/EdenAlon23/courtside-hall-manager)** ([live demo](https://courtside-hall-manager.vercel.app)): a basketball hall manager with court bookings, teams, RSVP and a Hebrew AI booking assistant. No double bookings, even under a race (PostgreSQL exclusion constraint).
+`ASP.NET Core` `PostgreSQL` `React` `TypeScript` `LLM`
+
+**📊 [Basketball League & Games Manager](https://github.com/EdenAlon23/basketball-teams-manager)** ([live](https://basketball-teams-manager.vercel.app)): pickup basketball nights on your phone. Balanced team shuffles, live game clock, per-player stats, standings and MVP.
+`React` `TypeScript` `ASP.NET Core`
+
+More projects, including websites for businesses, are on **[eden-alon.com](https://eden-alon.com)**.
+
+## Toolbox
+
+`C#` `.NET` `EF Core` `TypeScript` `React` `Next.js` `PostgreSQL` `Supabase` `Docker` `Vercel` `GitHub Actions` · Security: `Argon2id` `JWT & RBAC` `Row-Level Security` `CSP` `CodeQL`
