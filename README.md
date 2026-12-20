@@ -20,7 +20,7 @@ I turn messy real-world problems into secure, working systems, and I own them en
 **🏋️ [Highde Fitness Club](https://highdefitness.com/)**: a website plus an owner admin panel for a fitness club. The owner updates trainers, the weekly class schedule, photos, videos and testimonials alone, live on save.
 `HTML/CSS/JS` `Supabase` `Row-Level Security` `Accessibility` `SEO` `Vercel`
 
-More projects are, are on **[eden-alon.com](https://eden-alon.com)**.
+More projects, including more websites for businesses, are on **[eden-alon.com](https://eden-alon.com)**.
 
 ## Toolbox
 
